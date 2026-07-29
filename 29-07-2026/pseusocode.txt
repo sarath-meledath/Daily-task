@@ -132,3 +132,24 @@ END WHILE
 PRINT "Factorial =", factorial
 
 END
+
+Q13. Display the Appropriate Action Based on the Traffic Light Colour
+
+BEGIN
+
+INPUT colour
+
+IF colour = "Red" THEN
+    PRINT "Stop"
+ELSE IF colour = "Yellow" THEN
+    PRINT "Wait"
+ELSE IF colour = "Green" THEN
+    PRINT "Go"
+ELSE
+    PRINT "Invalid Colour"
+END IF
+
+END
+
+Q15. 15. Find Character Count in a String
+
