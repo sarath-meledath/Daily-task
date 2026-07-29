@@ -43,3 +43,41 @@ async function displayStudent() {
 }
 
 displayStudent();
+
+
+// Create another async function called displayStudent() that:
+// ● Awaits the Promise.
+// ● Displays the student information.
+// ● Uses try...catch for error handling.
+// Expected Output
+// {
+// id: 1,
+// name: "Rahul",
+// course: "BCA"
+// }
+
+
+async function getStudent() {
+    return new Promise(function (resolve, reject) {
+
+        setTimeout(function () {
+
+            resolve({
+                id:1,
+                name: "Rahul",
+                course: "BCA"
+            });
+        }, 2000);
+    });
+}
+
+async function displayStudent() {
+    try {
+        let student = await getStudent();
+        console.log(student);
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+displayStudent()

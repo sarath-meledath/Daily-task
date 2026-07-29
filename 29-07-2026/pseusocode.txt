@@ -1,0 +1,134 @@
+Q1. Check if a number is Even or Odd
+
+BEGIN 
+
+INPUT number
+
+if number mod 2 = 0 then 
+    PRINT even
+else 
+    PRINT odd
+
+END if
+
+END
+
+Q2. Check if a given number is divisible by another number
+
+BEGIN 
+
+INPUT number1, number2
+
+if number1 mod number2 = 0 then 
+    PRINT divisible
+else 
+    PRINT divisible
+
+END if
+
+END
+
+Q3. Find the largest of two numbers
+
+BEGIN
+
+INPUT number1, number2
+
+IF number1 > number2
+    PRINT number1, "is the largest"
+else
+    PRINT number2, "is the largest"
+END IF
+
+END
+
+Q4. Find average of n numbers
+
+BEGIN
+
+INPUT n
+
+
+if (n + 1) / 2 
+    PRINT average
+END if
+
+END
+
+Q5. Calculate student grade (>= 90 => A, >=80 => B, >=70 =>C, all other D)
+
+BEGIN
+
+INPUT marks
+
+if marks >= 90 then
+    PRINT "Grade A"
+else if marks >= 80 then
+    PRINT "Grade B"
+else if marks >= 70 then
+    PRINT "Grade C"
+else
+    PRINT "Grade D"
+END if
+
+END
+
+Q6. Check voting eligibility
+
+BEGIN
+
+INPUT age
+
+if age >= 18 then
+    PRINT "Eligible to Vote"
+else
+    PRINT "Not Eligible to Vote"
+END if
+
+END
+
+Q7. Find sum of first N natural numbers
+
+BEGIN
+
+INPUT n
+
+
+if n * (n + 1) / 2 
+    PRINT sum
+END if
+
+END
+
+Q8. Print Multiplication table of a given number
+
+BEGIN
+
+INPUT number
+
+i = 1
+
+WHILE i ≤ 10 DO
+    PRINT number, "×", i, "=", number * i
+    i = i + 1
+END WHILE
+
+END
+
+Q9. Find factorial of a number
+
+BEGIN
+
+INPUT N
+
+factorial = 1
+i = 1
+
+WHILE i ≤ N DO
+    factorial = factorial × i
+    i = i + 1
+END WHILE
+
+PRINT "Factorial =", factorial
+
+END
