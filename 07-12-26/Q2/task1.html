@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Feedback Form</title>
+  </head>
+  <body>
+    <h1>Student Feedback Form</h1>
+
+    <form>
+      <label for="student">Student Name:</label>
+      <input type="text" id="student" name="student" required />
+      <br /><br />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required />
+      <br /><br />
+
+      <label for="subject">Subject:</label>
+      <select id="subject" name="subject" required>
+        <option value="">Select Subject</option>
+        <option value="English">English</option>
+        <option value="Computer Science">Computer Science</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Database">Database</option>
+      </select>
+      <br /><br />
+
+      <p>How was the class?</p>
+
+      <input type="radio" id="exellent" name="class_feedback" value="Exellent" required />
+      <label for="exellent">Excellent</label>
+
+      <input type="radio" id="good" name="class_feedback" value="Good" />
+      <label for="good">Good</label>
+
+      <input type="radio" id="average" name="class_feedback" value="Average" />
+      <label for="average">Average</label>
+
+      <input type="radio" id="poor" name="class_feedback" value="Poor" />
+      <label for="poor">Poor</label>
+      <br /><br />
+
+      <p>Topics You Enjoyed:</p>
+
+      <input type="chackbox" id="html" name="topics" value="HTML" />
+      <label for="html">HTML</label>
+
+      <input type="checkbox" id="css" name="topics" value="CSS" />
+      <label for="css">CSS</label>
+
+      <input type="checkbox" id="javascript" name="topics" value="JavaScript" />
+      <label for="javascript">JavaScript</label>
+      <br /><br />
+
+      <label for="suggestions">Suggestions:</label>
+      <br>
+      <textarea name="suggestions" id="suggestions" rows="5" cols="40" placeholder="Write your suggestions here..."></textarea>
+      <br><br>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </body>
+</html>

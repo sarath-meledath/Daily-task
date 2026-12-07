@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Club Registration Form</title>
+  </head>
+  <body>
+    <h1>College Club Registration Form</h1>
+
+    <form>
+      <label for="fullname">Email Address:</label>
+      <input type="text" id="fullname" required />
+      <br /><br />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required />
+      <br /><br />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required />
+      <br /><br />
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required />
+      <br /><br />
+
+      <label for="department">Department:</label>
+      <select name="department" id="department" required>
+        <option value="">Select Department</option>
+        <option value="BCA">BCA</option>
+        <option value="BBA">BBA</option>
+        <option value="Bcom">B.Com</option>
+        <option value="BA">BA</option>
+        <option value="BSc">B.Sc</option>
+      </select>
+      <br /><br />
+
+      <p>Year of Study:</p>
+
+      <input type="radio" id="first" name="year" value="First Year" required />
+      <label for="first">First Year</label>
+
+      <input type="radio" id="second" name="year" value="Second Year" />
+      <label for="second">Second Year</label>
+
+      <input type="radio" id="third" name="year" value="Third Year" />
+      <label for="third">Third Year</label>
+      <br /><br />
+
+      <p>Clubs Interested In:</p>
+
+      <input type="checkbox" id="coding" name="clubs" value="Coding Club" />
+      <label for="coding">Coding Club</label>
+
+      <input type="checkbox" id="sports" name="clubs" value="Sports Club" />
+      <label for="sports">Sports Club</label>
+
+      <input type="checkbox" id="arts" name="clubs" value="Arts Club" />
+      <label for="arts">Arts Club</label>
+
+      <input type="checkbox" id="music" name="clubs" value="Music Club" />
+      <label for="music">Music Club</label>
+      <br /><br />
+
+      <label for="reason">Why do you want to join?</label>
+      <br />
+      <textarea id="reason" name="reason" rows="5" cols="40" placeholder="Write your reason here..." required></textarea>
+      <br /><br />
+
+      <input type="submit" value="Submit Registration" />
+    </form>
+  </body>
+</html>
